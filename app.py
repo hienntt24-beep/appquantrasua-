@@ -41,22 +41,29 @@ if "menu" not in st.session_state:
         },
         "Trà Đào Cam Sả": {
             "price": 32000,
-            "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=500&q=80"
+            "image": "https://nangtamvn.com/products/tra-dao-cam-sa"
         },
         "Matcha Latte Kem Cheese": {
             "price": 42000,
-            "image": "https://images.unsplash.com/photo-1515823662972-da6a2e4d3002?w=500&q=80"
+            "image": "https://traphucsang.vn/tra-sua-matcha-kem-cheese/"
         },
         "Trà Sữa Ô Long Nhài": {
             "price": 30000,
-            "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=500&q=80"
+            "image": "https://www.facebook.com/TraSuaWinggo/posts/whats-hype-about-oolong-nh%C3%A0i-s%E1%BB%AFa-c%E1%BB%A7a-winggo-everything-tr%C3%A0-oolong-c%E1%BB%A7a-winggo-l%C3%A0/122141973542651143/"
         },
         "Hồng Trà Macchiato": {
             "price": 36000,
-            "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=500&q=80"
+            "image": "https://sbiz.com.vn/macchiato-hong-tra-p7585.html"
         }
     }
-
+         "Cà Phê Muối": {
+            "price": 25000,
+            "image": "https://simexcodl.com.vn/cach-pha-ca-phe-muoi/"
+        },
+          "Cà Phê Trứng": {
+            "price": 25000,
+            "image": "https://www.sapo.vn/blog/cach-lam-ca-phe-trung"
+        },
 if "cart" not in st.session_state:
     st.session_state.cart = []
 
