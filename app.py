@@ -34,7 +34,7 @@ st.markdown("""
 # --- KHỞI TẠO DỮ LIỆU MẶC ĐỊNH (SESSION STATE) ---
 # Lưu ý: Bạn có thể thay thế các link ảnh dưới đây bằng link ảnh copy từ Google Hình Ảnh
 if "menu" not in st.session_state:
-    st.session_state.menu = 
+    st.session_state.menu = {
         "Trà Sữa Trân Châu Đường Đen": {
             "price": 35000,
             "image": "https://images.unsplash.com/photo-1558857563-b371033873b8?w=500&q=80"
