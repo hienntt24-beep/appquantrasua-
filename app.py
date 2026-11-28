@@ -54,8 +54,7 @@ if "menu" not in st.session_state:
         "Hồng Trà Macchiato": {
             "price": 36000,
             "image": "https://sbiz.com.vn/macchiato-hong-tra-p7585.html"
-        }
-    }
+        },
          "Cà Phê Muối": {
             "price": 25000,
             "image": "https://simexcodl.com.vn/cach-pha-ca-phe-muoi/"
@@ -63,7 +62,7 @@ if "menu" not in st.session_state:
           "Cà Phê Trứng": {
             "price": 25000,
             "image": "https://www.sapo.vn/blog/cach-lam-ca-phe-trung"
-        },
+        }
 if "cart" not in st.session_state:
     st.session_state.cart = []
 
