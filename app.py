@@ -63,6 +63,7 @@ if "menu" not in st.session_state:
             "price": 25000,
             "image": "https://www.sapo.vn/blog/cach-lam-ca-phe-trung"
         }
+        }
 if "cart" not in st.session_state:
     st.session_state.cart = []
 
