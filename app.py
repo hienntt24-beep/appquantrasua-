@@ -1,7 +1,7 @@
 import streamlit as st
 from datetime import datetime
 import streamlit.components.v1 as components
-st.image("anh.png")
+
 # --- CẤU HÌNH TRANG ---
 st.set_page_config(
     page_title="POS Trà Sữa - Hệ Thống Tính Tiền",
